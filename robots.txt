@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /YSTool/
+Disallow: /js/
+Disallow: /css/
+Disallow: /Reference/
+Disallow: /cbt-test/
 
 Sitemap: https://seoha57.github.io/TechBlog/sitemap.xml
